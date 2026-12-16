@@ -1,2 +1,2 @@
 
-!profile [](.(./img/Steg.png)
+![](./img/Steg.png)
