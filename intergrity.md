@@ -1,2 +1,0 @@
-
-![](./img/intergrity.png)
