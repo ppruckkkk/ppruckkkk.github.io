@@ -27,6 +27,9 @@ title: Security Controls in Daily Life
 
 เหตุผล: กล้องขัดขวางผู้กระทำผิดด้วยตัวเองไม่ได้ แต่ช่วยให้ตรวจพบความผิดปกติ และใช้ภาพย้อนหลังสืบหาข้อเท็จจริงได้
 
+(./img/profile.jpg)
+
+
 ## รายชื่อสมาชิกในกลุ่ม pok 9
 
 | No | Fullname | Student ID | Github Page |
