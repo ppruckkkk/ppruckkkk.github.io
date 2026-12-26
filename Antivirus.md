@@ -26,6 +26,8 @@ title: Security Controls in Daily Life
 
 เหตุผล: หน้าที่หลักคือหยุดมัลแวร์ก่อนที่จะทำงานและสร้างความเสียหาย นอกจากนี้ยังทำหน้าที่ตรวจจับ (Detective) และแก้ไข (Corrective) ได้ด้วย เมื่อสแกนพบและกักกันหรือลบไฟล์อันตราย
 
+![Antivirus](./img/Antivirus.jpg)
+
 ## รายชื่อสมาชิกในกลุ่ม pok 9
 
 | No | Fullname | Student ID | Github Page |
