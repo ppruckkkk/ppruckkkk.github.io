@@ -31,6 +31,6 @@ title: Security Controls in Daily Life
 | No | Fullname | Student ID | Github Page |
 | --- | --- | --- | --- |
 | 1 | นายวัศพล ปิ่นเกริกกริช | 6630200527 | [CCTV](https://watsapol-pinkrekkrij-art.github.io/CCTV), [Antivirus](https://watsapol-pinkrekkrij-art.github.io/Antivirus) |
-| 2 | นายวายุ แก้วเอี่ยม | 6630200543 | CCTV, Antivirus |
+| 2 | นายวายุ แก้วเอี่ยม | 6630200543 | [CCTV](https://VayuKX.github.io/CCTV), [Antivirus](https://VayuKx.github.io/Antivirus) |
 | 3 | นายกีรติ สำเริง | 6630200063 | [CCTV](https://ppruckkkk.github.io/CCTV), [Antivirus](https://ppruckkkk.github.io/Antivirus) |
 | 4 | นายสิรวิชญ์ ตาทิพย์ | 6630200632 | CCTV, Antivirus |
